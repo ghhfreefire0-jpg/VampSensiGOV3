@@ -14,7 +14,7 @@ jobs:
           gradle-version: "8.7"
       - name: Montar o APK
         run: |
-          unzip -o VampSensi-Android.zip -d projeto
+          unzip -o "VampSensi-Android.zip (2).zip" -d projeto
           ARQ=$(find projeto -name settings.gradle | head -n 1)
           test -n "$ARQ" || { echo "settings.gradle nao esta no zip"; exit 1; }
           gradle -p "$(dirname "$ARQ")" assembleDebug
